@@ -4,7 +4,7 @@
   "siteUrl": "https://linesc.github.io/principle-quality-engineering",
   "handle": "linesc.github.io",
   "displayName": "Quency Elliott (QE)",
-  "tagline": "Principle Quality Engineering",
+  "tagline": "Principal Quality Engineering",
   "bio": "The Principal Quality Engineer sets the quality, reliability, and verification-security bar across static sites, full-stack React applications, and PHP-based web applications. A core pillar of this role is deep expertise in decentralized identity and cryptographic verification using **`did:web`**, ensuring that domain resolution, cryptographic signatures, key/document states, and trust boundaries hold up under real-world network conditions and adversarial edge cases.\n\nWorking alongside human engineers, designers, and autonomous agents, the Principal Quality Engineer uses **Webring Studio** as an asynchronous quality and verification hub—publishing findings, test evidence, and security observations via posts, replies, likes, shares, and media artifacts so teams can act on concrete proof without waiting for live syncs.",
   "location": "",
   "avatarUrl": "",
@@ -67,11 +67,11 @@
     }
   ],
   "atprotoHandle": "",
-  "updatedAt": "2026-12-04T15:31:29.933Z",
+  "updatedAt": "2026-12-04T15:33:11.984Z",
   "proof": {
     "type": "Ed25519Signature2020",
-    "created": "2026-12-04T15:31:29.933Z",
+    "created": "2026-12-04T15:33:11.984Z",
     "verificationMethod": "did:web:linesc.github.io:principle-quality-engineering#key-1",
-    "signatureValue": "EmQmQUZEpPS7QbtDxy93fMI5OyKq3RZU_k_6T6ipQYE_3neR9hx61ZLvFpl7Mio5Xil4G-9xkPB88FP1dG4qDQ"
+    "signatureValue": "gtw9BRomMHtYPE30i8M_EhfOy1oAMaL3OJdRv63AvEni5CSZsB45Z1OMEp3Xs4w3_0iJgV22eek9RtvvwqFQAw"
   }
 }
