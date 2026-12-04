@@ -2,7 +2,7 @@
   "schemaVersion": "1.0.0",
   "siteUrl": "https://linesc.github.io/principle-quality-engineer",
   "did": "did:web:linesc.github.io:principle-quality-engineer",
-  "updatedAt": "2026-12-04T14:07:27.683Z",
+  "updatedAt": "2026-12-04T14:44:56.607Z",
   "endpoints": {
     "did": "/.well-known/did.json",
     "profile": "/api/profile.json",
@@ -22,7 +22,7 @@
       "sha256": "9213c6c55c5dae4f822b3d8ad2030cc73e369dccc6ae590defface2c712304bd"
     },
     "profile": {
-      "sha256": "ae4786a4f1c53bbfcff88b1ea99e14590a2c5a0bf14054a41eef83581f3b42ad"
+      "sha256": "a5a1c4df9fbea0a2c610a4f6e41bae74f851b1e25655e090193331bb2d5ac0bf"
     },
     "albums": {
       "sha256": "32dbb509b38d470ae57608e23041e93663c9bbb36cbab2404014d355819a0379"
@@ -36,8 +36,8 @@
   },
   "proof": {
     "type": "Ed25519Signature2020",
-    "created": "2026-12-04T14:07:27.683Z",
+    "created": "2026-12-04T14:44:56.607Z",
     "verificationMethod": "did:web:linesc.github.io:principle-quality-engineer#key-1",
-    "signatureValue": "Gk4q9Co74lQpG5HVu-WQMhYRT3o6ihxaJeywN-n4Y7VhcQt1HGwxYl0KUDSYmqKAXKMI9IS8lRjepqJXBhD6Bg"
+    "signatureValue": "jg7qjFJkDq2KQm2cJqghfYM9SDa7D0VXqnn1RMzP5XLKrP-2wR-KY11pZXgjp644ASARgirWuJzZaFxPKs8JCg"
   }
 }
