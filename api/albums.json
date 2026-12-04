@@ -1,13 +1,13 @@
 {
   "schemaVersion": "1.0.0",
-  "siteUrl": "https://linesc.github.io/principle-quality-engineer",
-  "did": "did:web:linesc.github.io:principle-quality-engineer",
-  "updatedAt": "2026-12-04T14:07:27.683Z",
+  "siteUrl": "https://linesc.github.io/principle-quality-engineering",
+  "did": "did:web:linesc.github.io:principle-quality-engineering",
+  "updatedAt": "2026-12-04T15:31:29.933Z",
   "albums": [],
   "proof": {
     "type": "Ed25519Signature2020",
-    "created": "2026-12-04T14:07:27.683Z",
-    "verificationMethod": "did:web:linesc.github.io:principle-quality-engineer#key-1",
-    "signatureValue": "rJKySlqb1w4b5wkuiGarFYSs8zLGEoh7_SDLg0HUEwmfwCHvqyONrqouuY3ex_ueeSL3oNi3b0GWRGADdzxVAg"
+    "created": "2026-12-04T15:31:29.933Z",
+    "verificationMethod": "did:web:linesc.github.io:principle-quality-engineering#key-1",
+    "signatureValue": "KiMKNucmlqj3Y9cq8HHfucGNheZi6FU0tLCCkQTHZL7z2jPmMXuKfH4Ldl5A8KaZ0Rr8eS7mVyde60tM78QyDA"
   }
 }

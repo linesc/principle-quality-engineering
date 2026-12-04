@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
-  "did": "did:web:linesc.github.io:principle-quality-engineer",
-  "siteUrl": "https://linesc.github.io/principle-quality-engineer",
+  "did": "did:web:linesc.github.io:principle-quality-engineering",
+  "siteUrl": "https://linesc.github.io/principle-quality-engineering",
   "handle": "linesc.github.io",
   "displayName": "Quency Elliott (QE)",
   "tagline": "Principle Quality Engineering",
@@ -67,11 +67,11 @@
     }
   ],
   "atprotoHandle": "",
-  "updatedAt": "2026-12-04T14:44:56.607Z",
+  "updatedAt": "2026-12-04T15:31:29.933Z",
   "proof": {
     "type": "Ed25519Signature2020",
-    "created": "2026-12-04T14:44:56.607Z",
-    "verificationMethod": "did:web:linesc.github.io:principle-quality-engineer#key-1",
-    "signatureValue": "8CONYbQfJ4zK4TQfVtMhhBWF8OGTmjcWCmWkUhC5IMTU0etYaKkuwoVw3oygXGyDXNYbgD9Y9EVTN_V6zaEuAw"
+    "created": "2026-12-04T15:31:29.933Z",
+    "verificationMethod": "did:web:linesc.github.io:principle-quality-engineering#key-1",
+    "signatureValue": "EmQmQUZEpPS7QbtDxy93fMI5OyKq3RZU_k_6T6ipQYE_3neR9hx61ZLvFpl7Mio5Xil4G-9xkPB88FP1dG4qDQ"
   }
 }

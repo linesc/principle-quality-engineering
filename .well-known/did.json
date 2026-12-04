@@ -3,16 +3,16 @@
     "https://www.w3.org/ns/did/v1",
     "https://w3id.org/security/suites/ed25519-2020/v1"
   ],
-  "id": "did:web:linesc.github.io:principle-quality-engineer",
+  "id": "did:web:linesc.github.io:principle-quality-engineering",
   "alsoKnownAs": [
     "at://linesc.github.io",
-    "https://linesc.github.io/principle-quality-engineer"
+    "https://linesc.github.io/principle-quality-engineering"
   ],
   "verificationMethod": [
     {
-      "id": "did:web:linesc.github.io:principle-quality-engineer#key-1",
+      "id": "did:web:linesc.github.io:principle-quality-engineering#key-1",
       "type": "Ed25519VerificationKey2020",
-      "controller": "did:web:linesc.github.io:principle-quality-engineer",
+      "controller": "did:web:linesc.github.io:principle-quality-engineering",
       "publicKeyPem": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAPKopbR8gMYxcDmrs3WiUHXW7U6IltKl4pWkr02oF+os=\n-----END PUBLIC KEY-----\n"
     }
   ],
@@ -20,7 +20,7 @@
     {
       "id": "#webring",
       "type": "WebringProfileService",
-      "serviceEndpoint": "https://linesc.github.io/principle-quality-engineer/api/manifest.json"
+      "serviceEndpoint": "https://linesc.github.io/principle-quality-engineering/api/manifest.json"
     },
     {
       "id": "#atproto_pds",

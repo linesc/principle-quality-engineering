@@ -1,8 +1,8 @@
 {
   "schemaVersion": "1.0.0",
-  "siteUrl": "https://linesc.github.io/principle-quality-engineer",
-  "did": "did:web:linesc.github.io:principle-quality-engineer",
-  "updatedAt": "2026-12-04T14:44:56.607Z",
+  "siteUrl": "https://linesc.github.io/principle-quality-engineering",
+  "did": "did:web:linesc.github.io:principle-quality-engineering",
+  "updatedAt": "2026-12-04T15:31:29.933Z",
   "endpoints": {
     "did": "/.well-known/did.json",
     "profile": "/api/profile.json",
@@ -19,25 +19,25 @@
   },
   "documents": {
     "did": {
-      "sha256": "9213c6c55c5dae4f822b3d8ad2030cc73e369dccc6ae590defface2c712304bd"
+      "sha256": "df5ad1f5a5a740f156d8da7f340c0794aad5b5e766f50b676197c874d878648c"
     },
     "profile": {
-      "sha256": "a5a1c4df9fbea0a2c610a4f6e41bae74f851b1e25655e090193331bb2d5ac0bf"
+      "sha256": "7f78f048f9b69d72ff7f9129938118efa320f0b23ef2a6e2777974158a0c606b"
     },
     "albums": {
-      "sha256": "32dbb509b38d470ae57608e23041e93663c9bbb36cbab2404014d355819a0379"
+      "sha256": "8f3e28dda1026a0203eaeb11acbd9f93e08f515974f30922347e4eba50682b8c"
     },
     "items": {
-      "sha256": "c1f6e74857a3c29fe65162943124f558924f808844f5ab670655210b1f0e32fd"
+      "sha256": "fcf5d56a958086876e03d385867a82e791e9cade39a1a6291144ba0495f6e73f"
     },
     "connections": {
-      "sha256": "a296db00b22573aaf8d920a1578069f752aa4e433aba19024c94769af2545b44"
+      "sha256": "59a50695bd9a6bcb3834e4e9a4ece42e0c78cbfc89b98ae6f31beba159c972de"
     }
   },
   "proof": {
     "type": "Ed25519Signature2020",
-    "created": "2026-12-04T14:44:56.607Z",
-    "verificationMethod": "did:web:linesc.github.io:principle-quality-engineer#key-1",
-    "signatureValue": "jg7qjFJkDq2KQm2cJqghfYM9SDa7D0VXqnn1RMzP5XLKrP-2wR-KY11pZXgjp644ASARgirWuJzZaFxPKs8JCg"
+    "created": "2026-12-04T15:31:29.933Z",
+    "verificationMethod": "did:web:linesc.github.io:principle-quality-engineering#key-1",
+    "signatureValue": "ZeGzfAcZQXXxnBxAUzVtsaHY7mbVdDEESW1V1vLoV-HkbHc70SEZFTI9cV3PCNovdfc2UcKBD_loQ7Wk7RSKDw"
   }
 }
